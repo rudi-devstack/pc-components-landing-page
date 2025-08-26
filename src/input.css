@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d1b2a;
+  --color-aksen: #ffd700;
+  --color-others: #f8f9fa;
+}
+
+@layer utilities {
+  .container {
+    @apply px-8 md:px-16 lg:px-26; /* Padding horizontal custom */
+  }
+  .navbar-fixed {
+    @apply fixed z-[999] bg-transparent shadow-sm;
+    backdrop-filter: blur(30px);
+  }
+}
+
+.nav-active {
+  @apply block;
+}
+
+.nav {
+  @apply hover:text-sky-500 lg:hover:text-others lg:border-b-2 lg:border-transparent lg:hover:border-others lg:text-others cursor-pointer;
+}
+
+.nav-scrolled {
+  @apply hover:text-sky-500 lg:hover:text-slate-900 lg:border-b-2 lg:border-transparent lg:hover:border-slate-900 lg:text-slate-900 cursor-pointer;
+}
+
+.half-underline::after {
+  content: "";
+  @apply absolute bottom-0 right-1/2 transform bg-sky-500 translate-x-1/2 w-1/2 h-[3px];
+}
+
